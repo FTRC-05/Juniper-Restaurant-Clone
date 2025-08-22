@@ -1,0 +1,363 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+header img{
+    height: 90px;
+}
+
+body{
+    scroll-behavior: smooth;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 120px;
+    background-color: white;
+    height: 110px;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+nav ul li{
+    list-style-type: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+}
+
+nav .phone{
+    margin-top: 20px;
+}
+
+.hero{
+    background-image: url(https://i.pinimg.com/1200x/15/13/98/151398d28549908002303bc0201bf2f8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    background-attachment: fixed;
+}
+
+.hero p{
+    text-align: center;
+    font-size: 80px;
+    color: white;
+    padding: 80px 0px;
+    text-shadow: 2px 2px 2px  black;
+}
+
+.hero button{
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    width: 180px;
+    height: 60px;
+    border-radius: 6px;
+    border: none;
+    background-color: #73939B;
+    color: white;
+    font-weight: bold;
+}
+
+.about{
+    background-color: white;
+    padding: 100px 60px;
+}
+
+.about .container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about .container .img img{
+    margin-top: 100px;
+}
+
+.container-flex{
+    display: block;
+}
+
+.container-flex img{
+    display: block;
+    margin: 0 auto;
+}
+
+.container-flex .content h2{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 32px;
+}
+.container-flex .content p{
+    text-align: justify;
+    padding: 20px 65px;
+}
+.container-flex .content #one{
+    line-height: 1.5;
+    font-size: 20px;
+}
+.container-flex .content #two{
+    line-height: 1.5;
+    font-size: 15px;
+    color: grey;
+}
+.container-flex .content button{
+    display: block;
+    margin-left: 60px;
+    font-size: 15px;
+    color: white;
+    padding: 20px;
+    background-color: #73939B;
+    border: none;
+    border-radius: 5px;
+    width: 180px;
+    text-transform: capitalize;
+}
+
+
+.features{
+    background-color: #DEE7E4;
+    padding: 80px 40px;
+}
+
+.features .container{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+}
+
+.features .container .content{
+    display: flex;
+    gap: 20px;
+}
+.features .container .content p{
+    line-height: 2.0;
+    font-weight: 100;
+}
+.features .container .content h3{
+    padding-bottom: 25px;
+    text-transform: capitalize;
+}
+.features .container .content img{
+    width: 50px;
+}
+
+.features .apart{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color: gray;
+}
+
+.features .apart #head{
+    padding-bottom: 20px;
+}
+.features .apart #body{
+    line-height: 2.0;
+}
+
+
+.discovery{
+    background-color: #73939B;
+    padding: 80px 0px;
+}
+
+.discovery .container{
+    display: flex;
+    justify-content: center;
+    gap: 160px;
+}
+
+.discovery .container .text{
+    margin: 90px 0px;
+}
+
+.discovery .container .text h3{
+    font-family: cursive;
+    font-size: 35px;
+    padding-bottom: 10px;
+}
+.discovery .container .text h4{
+    font-size: 40px;
+    padding-bottom: 30px;
+    color: white
+}
+.discovery .container .text p{
+    padding-bottom: 30px;
+    color: silver;
+}
+.discovery .container .text ul li{
+   /* list-style-type: ; */
+    color: white;
+    line-height: 2.0;
+}
+.discovery .container .text button{
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    width: 180px;
+    height: 60px;
+    border-radius: 6px;
+    border: none;
+    background-color: #a4dfee;
+    color: white;
+    font-weight: bold;
+}
+
+.counter{
+    background-color: #DEE7E4;
+    padding: 60px 0px;
+}
+
+.counter .container{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 100px;
+}
+
+.counter .container #number{
+    font-family: cursive;
+    font-weight: 100;
+    font-size: 50px;
+}
+.counter .container #text{
+    text-transform: capitalize;
+    text-align: center;
+}
+
+.menu{
+    background-color: white;
+    padding: 80px 40px;
+}
+
+.menu .container{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 30px;
+    height: 500px;
+}
+
+.menu h3{
+    font-family: cursive;
+    color: #b2bbb8;
+    text-align: center;
+    font-weight: 100;
+}
+
+.menu h2{
+    font-size: 40px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.menuBox{
+    background-color: rgb(39, 39, 39);
+    color: white;
+    padding: 40px;
+    width: 500px;
+}
+
+.menuBox .row{
+    display: flex;
+    justify-content: space-between;
+}
+
+.partition{
+    margin: 30px 0px;
+}
+
+.partition .row{
+    padding-bottom: 10px;
+}
+
+.partition .content {
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: grey;
+}
+
+.partition .row p{
+    text-transform: capitalize;
+}
+.partition .row a{
+    color: rgb(54, 131, 248);
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+footer{
+    background-color: #41575e;
+    padding: 80px 40px;
+}
+
+footer .container{
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .container .res{
+    display: flex;
+    gap: 20px;
+}
+
+footer .restuarant p{
+    text-align: center;
+    color: silver;
+}
+footer .container .res .links ul li {
+    list-style: none;
+}
+footer .container .res .links ul li a{
+    list-style: none;
+    text-decoration: none;
+    color: rgb(116, 115, 115);
+    text-transform: capitalize;
+    line-height: 2.5;
+    font-weight: 500;
+}
+
+footer .container .res .links ul li a:hover{
+    transition: 0.75s ease-in;
+    color: white;
+    cursor: pointer;
+}
+
+footer .contact p{
+    color: silver;
+}
+
+footer .contact #phone{
+    color: white;
+}
+
+footer .contact .call{
+    padding-bottom: 20px;
+}
+
+footer .contact a{
+    color: white;
+    text-decoration: none;
+}
+
+footer .copyright{
+    border-top: 1px solid black;
+    text-align: center;
+    margin: 40px 0px;
+    color: white;
+    padding: 20px 0;
+    border-radius: 10px;
+}

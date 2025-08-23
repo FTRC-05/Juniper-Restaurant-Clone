@@ -384,6 +384,10 @@ footer .copyright{
         display: none;
     }
 
+    nav img{
+        width: 95%;
+    }
+
     .menuBtn{
         display: flex;
     }

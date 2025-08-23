@@ -9,6 +9,10 @@ header img{
     height: 90px;
 }
 
+.menuBtn{
+    display: none;
+}
+
 body{
     scroll-behavior: smooth;
 }
@@ -200,9 +204,16 @@ nav .phone{
     color: silver;
 }
 .discovery .container .text ul li{
-   /* list-style-type: ; */
+   list-style-type: none;
     color: white;
     line-height: 2.0;
+}
+
+.discovery .container .text ul li::before {
+  content: "✓";
+  font-size: 1em; 
+  color: #c0c0c0; 
+  padding-right: 10px; 
 }
 .discovery .container .text button{
     display: block;
@@ -268,7 +279,7 @@ nav .phone{
     background-color: rgb(39, 39, 39);
     color: white;
     padding: 40px;
-    width: 500px;
+    width: 50%;
 }
 
 .menuBox .row{
@@ -360,4 +371,209 @@ footer .copyright{
     color: white;
     padding: 20px 0;
     border-radius: 10px;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 600px){
+
+    nav{
+        padding: 20px 20px;
+    }
+    nav ul li a, .phone{
+        display: none;
+    }
+
+    .menuBtn{
+        display: flex;
+        margin-top: 20px;
+    }
+
+    .hero p{
+        font-size: 40px;
+    }
+
+    .about{
+        padding: 40px 0px;
+    }
+
+    .about .container{
+        flex-direction: column;
+    }
+
+    .about .container .img img{
+        width: 90%;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .about .container .content img{
+        width: 100%;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .about .content p{
+        text-align: left;
+        padding: 15px 20px;
+    }
+
+    .container-flex .content button{
+        display: block;
+        margin-left: 18px;
+    }
+
+    .features{
+        padding: 40px 20px;
+    }
+
+    .features .container{
+        flex-direction: column;
+    }
+
+    .features .container .content p{
+    line-height: 1.5;
+    font-weight: 100;
+    }
+
+    .features .container .content{
+        display: block;
+    }
+    .features .container .content img{
+        display: block;
+        margin: 0 auto;
+        width: 50%;
+    }
+
+    .features .apart{
+        display: block;
+    }
+
+    .features .apart img{
+        /* display: block;
+        margin: 0 auto; */
+        width: 100%;
+        height: 200px;
+    }
+
+    .discovery{
+        padding: 30px 20px;
+    }
+
+    .discovery .container{
+        display: block;
+    }
+
+    .discovery img{
+        display: none;
+    }
+
+    .discovery .container .text h3{
+        font-size: 20px;
+    }
+
+    .discovery .container .text h4{
+        font-size: 30px;
+    }
+
+    .counter .container{
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .counter .container #number{
+        text-align: center;
+    }
+
+    .menu{
+        padding: 40px 10px;
+    }
+
+
+    .menu .container{
+        height: auto;
+        flex-direction: column;
+    }
+
+    .menuBox{
+        width: 100%;
+    }
+
+    .menu .img img{
+        display: none;
+    }
+
+    footer .container{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    footer .container .res{
+        flex-direction: column;
+    }
+
+    footer .restuarant p{
+        text-align: left;
+        font-size: 14px;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px){
+    
+     nav ul li a, .phone{
+        display: none;
+    }
+
+     .menuBtn{
+        display: flex;
+        margin-top: 20px;
+    }
+
+    .hero p{
+        font-size: 60px;
+    }
+
+    .about{
+        padding: 40px 0px;
+    }
+
+    .about .container{
+        gap: 0px;
+    }
+
+    .about .container .img img{
+        width: 90%;
+        display: block;
+        margin: 0 auto;
+        margin-top: 250px;
+    }
+
+    .discovery{
+        padding: 80px 20px;
+    }
+
+    .discovery .container{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+    .discovery img{
+        width: 50%;
+        height: 100%;
+        margin-top: 10%;
+    }
+
+    .menuBox{
+        width: 80%;
+    }
+
+    .menu .img img{
+        width: 100%;
+    }
+
+    footer .container{
+    display: flex;
+    justify-content: space-between;
+    gap: 30%;
+}
 }

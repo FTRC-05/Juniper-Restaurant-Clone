@@ -20,7 +20,8 @@ body{
 nav{
     display: flex;
     justify-content: space-between;
-    padding: 20px 120px;
+    padding: 20px 20px;
+    align-items: center;
     background-color: white;
     height: 110px;
 }
@@ -376,7 +377,8 @@ footer .copyright{
 @media only screen and (min-width: 320px) and (max-width: 600px){
 
     nav{
-        padding: 20px 20px;
+        padding: 10px 10px;
+        align-items: center;
     }
     nav ul li a, .phone{
         display: none;
@@ -384,8 +386,8 @@ footer .copyright{
 
     .menuBtn{
         display: flex;
-        margin-top: 20px;
     }
+
 
     .hero p{
         font-size: 40px;
